@@ -1,0 +1,14 @@
+@import 'tailwindcss';
+
+.popup-animation {
+    margin-top: 80px;
+    opacity: 0;
+    animation: popup 0.2s ease-out forwards;
+}
+
+@keyframes popup {
+    to {
+        margin-top: 0;
+        opacity: 1;
+    }
+}
